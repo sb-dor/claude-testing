@@ -1,0 +1,57 @@
+{
+  "@@locale": "en",
+  "appTitle": "DevNotes",
+  "notesTitle": "Notes",
+  "notesEmptyTitle": "No notes yet",
+  "notesEmptyHint": "Tap + to create your first note",
+  "noteCreateTitle": "New note",
+  "noteEditTitle": "Edit note",
+  "noteTitleLabel": "Title",
+  "noteTitleHint": "Untitled",
+  "noteContentLabel": "Content",
+  "noteContentHint": "Write something…",
+  "noteUntitled": "Untitled",
+  "actionSave": "Save",
+  "actionCancel": "Cancel",
+  "actionDelete": "Delete",
+  "actionRetry": "Try again",
+  "actionPin": "Pin",
+  "actionUnpin": "Unpin",
+  "labelPinned": "Pinned",
+  "noteDeletionTitle": "Delete note",
+  "noteDeletionConfirm": "This note will be permanently deleted. Continue?",
+  "noteSavedMessage": "Note saved",
+  "noteDeletedMessage": "Note deleted",
+  "errorGeneric": "Something went wrong",
+  "loading": "Loading…",
+  "activityTitle": "Activity",
+  "activitySubtitle": "{count} notes in the last year",
+  "@activitySubtitle": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "activityTooltip": "{count} on {date}",
+  "@activityTooltip": {
+    "placeholders": {
+      "count": { "type": "int" },
+      "date": { "type": "String" }
+    }
+  },
+  "activityLess": "Less",
+  "activityMore": "More",
+  "sortLabel": "Sort",
+  "sortCreatedDesc": "Newest first",
+  "sortCreatedAsc": "Oldest first",
+  "sortUpdatedDesc": "Recently edited",
+  "sortTitleAsc": "Title A–Z",
+  "themeLabel": "Theme",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "settingsTitle": "Settings",
+  "languageLabel": "Language",
+  "languageSystem": "System",
+  "languageEnglish": "English",
+  "languageRussian": "Russian"
+}

@@ -1,0 +1,57 @@
+{
+  "@@locale": "ru",
+  "appTitle": "DevNotes",
+  "notesTitle": "Заметки",
+  "notesEmptyTitle": "Пока нет заметок",
+  "notesEmptyHint": "Нажмите +, чтобы создать первую заметку",
+  "noteCreateTitle": "Новая заметка",
+  "noteEditTitle": "Редактировать заметку",
+  "noteTitleLabel": "Заголовок",
+  "noteTitleHint": "Без названия",
+  "noteContentLabel": "Текст",
+  "noteContentHint": "Напишите что-нибудь…",
+  "noteUntitled": "Без названия",
+  "actionSave": "Сохранить",
+  "actionCancel": "Отмена",
+  "actionDelete": "Удалить",
+  "actionRetry": "Повторить",
+  "actionPin": "Закрепить",
+  "actionUnpin": "Открепить",
+  "labelPinned": "Закреплено",
+  "noteDeletionTitle": "Удалить заметку",
+  "noteDeletionConfirm": "Заметка будет удалена навсегда. Продолжить?",
+  "noteSavedMessage": "Заметка сохранена",
+  "noteDeletedMessage": "Заметка удалена",
+  "errorGeneric": "Что-то пошло не так",
+  "loading": "Загрузка…",
+  "activityTitle": "Активность",
+  "activitySubtitle": "{count} заметок за последний год",
+  "@activitySubtitle": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "activityTooltip": "{count} — {date}",
+  "@activityTooltip": {
+    "placeholders": {
+      "count": { "type": "int" },
+      "date": { "type": "String" }
+    }
+  },
+  "activityLess": "Меньше",
+  "activityMore": "Больше",
+  "sortLabel": "Сортировка",
+  "sortCreatedDesc": "Сначала новые",
+  "sortCreatedAsc": "Сначала старые",
+  "sortUpdatedDesc": "Недавно изменённые",
+  "sortTitleAsc": "По заголовку А–Я",
+  "themeLabel": "Тема",
+  "themeSystem": "Системная",
+  "themeLight": "Светлая",
+  "themeDark": "Тёмная",
+  "settingsTitle": "Настройки",
+  "languageLabel": "Язык",
+  "languageSystem": "Системный",
+  "languageEnglish": "Английский",
+  "languageRussian": "Русский"
+}

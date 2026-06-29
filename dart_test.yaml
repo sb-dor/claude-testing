@@ -1,0 +1,7 @@
+# Test tags used across the mirrored feature suites under test/src/feature/.
+# Run a slice with e.g. `flutter test --tags controller` or `--tags widget`.
+tags:
+  model: # pure model tests (copyWith / equality / fromJson)
+  data: # repository behaviour + JSON converter round-trips
+  controller: # StateController state-transition tests against fakes
+  widget: # widget/screen tests pumped against an in-memory database
